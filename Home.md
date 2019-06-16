@@ -1,1 +1,1 @@
-Welcome to the uploader wiki!
+# [https://github.com/hw-xx/uploader/wiki/Cum-plătim-uploaderii](https://github.com/hw-xx/uploader/wiki/Cum-plătim-uploaderii)
